@@ -2,7 +2,7 @@
 title: Home
 description: 
 published: true
-date: 2026-08-18T14:39:06.734Z
+date: 2026-08-18T14:39:38.309Z
 tags: 
 editor: markdown
 dateCreated: 2026-08-18T14:15:47.965Z
